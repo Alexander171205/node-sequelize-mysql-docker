@@ -1,0 +1,4 @@
+# Archivos y carpetas que Git debe ignorar
+mysql_data/
+node_modules/
+.dockerignore
